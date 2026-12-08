@@ -17,9 +17,9 @@ COPY ./src/overlay /
 # 1. 预装 install-fs.sh 所需的工具及 dracut 驱动打包工具，确保 bootupd 位于标准 PATH
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-         batcat \
-         fdfind \
-         rg \
+         bat \
+         fd-find \
+         ripgrep \
     && BOOTUPD_BIN=$(find /usr -name bootupd -type f -executable 2>/dev/null | head -n1) \
     && if [ -n "$BOOTUPD_BIN" ] && ! command -v bootupd >/dev/null 2>&1; then \
          ln -sf "$BOOTUPD_BIN" /usr/local/bin/bootupd; \
