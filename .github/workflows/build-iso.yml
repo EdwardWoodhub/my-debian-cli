@@ -2,6 +2,9 @@ name: Build CLI ISO
 
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Full Pipeline"]
+    types: [completed]
 
 permissions:
   contents: write
