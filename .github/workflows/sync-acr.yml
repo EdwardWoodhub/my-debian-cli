@@ -2,7 +2,7 @@ name: Sync GHCR to Aliyun ACR
 
 on:
   workflow_run:
-    workflows: ["Full Pipeline"]
+    workflows: ["Build CLI ISO"]
     types: [completed]
   workflow_dispatch:
 
