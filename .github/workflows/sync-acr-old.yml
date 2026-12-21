@@ -1,10 +1,6 @@
 name: Sync OCI Image to Aliyun ACR
 
 on:
-  workflow_run:
-    workflows: ["Full Pipeline"]
-    types:
-      - completed
   workflow_dispatch:
 
 jobs:
