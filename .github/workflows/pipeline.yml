@@ -40,7 +40,8 @@ jobs:
   run:
     uses: EdwardWoodhub/DaemonCores-CI/.github/workflows/full-pipeline.yml@main
     with:
-      enable_base: true
+      enable_base: false
+      base_repo: 'EdwardWoodhub/my-debian-bootc'
       update_base: ${{ inputs.update_base }}
       rebuild_env: ${{ inputs.rebuild_env }}
       run_debs: ${{ inputs.run_debs }}
